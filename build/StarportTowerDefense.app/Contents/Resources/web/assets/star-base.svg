@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 128">
+  <defs>
+    <linearGradient id="baseShell" x1="12" y1="10" x2="84" y2="118">
+      <stop stop-color="#8dffbd"/>
+      <stop offset=".48" stop-color="#39d98a"/>
+      <stop offset="1" stop-color="#116949"/>
+    </linearGradient>
+    <filter id="baseGlow" x="-40%" y="-30%" width="180%" height="170%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <ellipse cx="48" cy="111" rx="34" ry="10" fill="#081016" opacity=".35"/>
+  <path fill="#13251e" stroke="#98ffd0" stroke-width="3" d="M48 8 80 26v74l-32 20-32-20V26z"/>
+  <path fill="url(#baseShell)" filter="url(#baseGlow)" d="M48 18 70 31v62l-22 14-22-14V31z"/>
+  <path fill="#0e2f23" d="M35 43h26v36H35z"/>
+  <path fill="#dfffee" d="M40 49h16v8H40zm0 15h16v8H40z"/>
+  <path fill="#13251e" d="m48 18 11 27H37z"/>
+</svg>

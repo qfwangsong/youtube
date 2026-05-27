@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <radialGradient id="core" cx="50%" cy="42%" r="55%">
+      <stop stop-color="#f8eeff"/>
+      <stop offset=".36" stop-color="#c875ff"/>
+      <stop offset=".72" stop-color="#4fd8d1"/>
+      <stop offset="1" stop-color="#17303c"/>
+    </radialGradient>
+    <linearGradient id="base" x1="19" y1="19" x2="78" y2="83">
+      <stop stop-color="#69758a"/>
+      <stop offset="1" stop-color="#161d29"/>
+    </linearGradient>
+    <filter id="riftGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path fill="#080d13" opacity=".38" d="M18 72 48 54l30 18-30 17z"/>
+  <path fill="url(#base)" stroke="#93a3bd" stroke-width="2" d="M18 61 48 43l30 18-30 18z"/>
+  <path fill="#141b27" stroke="#2d3b52" stroke-width="4" d="M29 58 48 47l19 11-19 12z"/>
+  <circle cx="48" cy="44" r="24" fill="#121824" stroke="#8be8ff" stroke-width="3"/>
+  <circle cx="48" cy="44" r="16" fill="url(#core)" filter="url(#riftGlow)"/>
+  <path fill="none" stroke="#e7c6ff" stroke-linecap="round" stroke-width="4" d="M31 25c11 7 24 7 34 0M31 63c11-7 24-7 34 0"/>
+  <path fill="#73fff3" opacity=".9" d="m18 35-9-5 10-4zm60 0 9-5-10-4z"/>
+  <circle cx="48" cy="44" r="5" fill="#ffffff"/>
+</svg>

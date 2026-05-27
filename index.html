@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>星港塔防</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="play-area" aria-label="星港塔防游戏区域">
+        <canvas id="gameCanvas" width="960" height="540"></canvas>
+      </section>
+
+      <aside class="control-panel" aria-label="游戏控制面板">
+        <header>
+          <p class="eyebrow">亲子编程项目</p>
+          <h1>星港塔防</h1>
+        </header>
+
+        <div class="stats-grid" aria-live="polite">
+          <div>
+            <span>生命</span>
+            <strong id="livesText">20</strong>
+          </div>
+          <div>
+            <span>金币</span>
+            <strong id="coinsText">140</strong>
+          </div>
+          <div>
+            <span>波次</span>
+            <strong id="waveText">0</strong>
+          </div>
+          <div>
+            <span>得分</span>
+            <strong id="scoreText">0</strong>
+          </div>
+          <div>
+            <span>星币</span>
+            <strong id="starsText">0</strong>
+          </div>
+          <div>
+            <span>最高</span>
+            <strong id="bestWaveText">0</strong>
+          </div>
+        </div>
+
+        <section class="wave-panel" aria-live="polite">
+          <div class="wave-panel-head">
+            <span id="wavePreviewTitle">下一波</span>
+            <strong id="wavePreviewNumber">第 1 波</strong>
+          </div>
+          <div id="wavePreviewList" class="wave-preview-list"></div>
+        </section>
+
+        <div class="toolbox">
+          <button id="basicTowerButton" class="tower-button selected" type="button">
+            <img class="tower-icon" src="assets/tower-pulse.svg" alt="" />
+            <span>
+              <strong>脉冲塔</strong>
+              <small>40 金币</small>
+            </span>
+          </button>
+          <button id="slowTowerButton" class="tower-button" type="button">
+            <img class="tower-icon" src="assets/tower-frost.svg" alt="" />
+            <span>
+              <strong>冰霜塔</strong>
+              <small>60 金币</small>
+            </span>
+          </button>
+          <button id="splashTowerButton" class="tower-button" type="button">
+            <img class="tower-icon" src="assets/tower-rift.svg" alt="" />
+            <span>
+              <strong>裂波塔</strong>
+              <small>75 金币 · 范围</small>
+            </span>
+          </button>
+          <button id="chainTowerButton" class="tower-button" type="button">
+            <img class="tower-icon" src="assets/tower-chain.svg" alt="" />
+            <span>
+              <strong>电磁塔</strong>
+              <small>90 金币 · 连锁</small>
+            </span>
+          </button>
+        </div>
+
+        <section id="towerPanel" class="tower-panel hidden" aria-live="polite">
+          <div class="tower-panel-head">
+            <div>
+              <span>已选择防御塔</span>
+              <strong id="towerNameText">脉冲塔</strong>
+            </div>
+            <b id="towerLevelText">Lv.1</b>
+          </div>
+          <div id="towerStatsText" class="tower-stats">伤害 17 · 射程 118 · 攻速 0.52s</div>
+          <button id="upgradeTowerButton" type="button">升级</button>
+        </section>
+
+        <div class="actions">
+          <button id="startWaveButton" type="button">开始下一波</button>
+          <a class="action-link" href="shop.html">进入商城</a>
+          <button id="pauseButton" class="secondary" type="button">暂停</button>
+          <button id="resetButton" class="secondary" type="button">重开</button>
+        </div>
+
+        <p id="messageText" class="message">点击地图空地建塔，然后开始第一波。</p>
+      </aside>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>

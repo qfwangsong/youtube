@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="gold" x1="18" y1="16" x2="78" y2="84">
+      <stop stop-color="#fff2a8"/>
+      <stop offset="0.48" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#c9851c"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="14" y1="18" x2="82" y2="88">
+      <stop stop-color="#526278"/>
+      <stop offset="1" stop-color="#161d29"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path fill="#080d13" opacity=".38" d="M18 71 48 54l30 17-30 17z"/>
+  <path fill="url(#steel)" stroke="#86a0bf" stroke-width="2" d="M17 60 48 42l31 18-31 18z"/>
+  <path fill="#283344" stroke="#111821" stroke-width="4" d="M29 56 48 45l19 11-19 11z"/>
+  <circle cx="48" cy="45" r="24" fill="#111821" stroke="#516780" stroke-width="4"/>
+  <circle cx="48" cy="45" r="17" fill="url(#gold)" stroke="#fff0a5" stroke-width="3"/>
+  <path fill="#111821" d="M46 12h4l7 25H39z"/>
+  <path fill="#ffec85" filter="url(#glow)" d="M44 17h8l4 20H40z"/>
+  <circle cx="48" cy="45" r="7" fill="#fff8c7"/>
+  <path fill="#ffd166" opacity=".8" d="M24 25 13 20l6 11zm48 0 11-5-6 11z"/>
+</svg>

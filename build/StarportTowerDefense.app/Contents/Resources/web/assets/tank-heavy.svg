@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112">
+  <defs>
+    <linearGradient id="heavy" x1="18" y1="20" x2="94" y2="95">
+      <stop stop-color="#c7d1e1"/>
+      <stop offset=".45" stop-color="#7f8da6"/>
+      <stop offset="1" stop-color="#303849"/>
+    </linearGradient>
+    <linearGradient id="plating" x1="29" y1="26" x2="82" y2="86">
+      <stop stop-color="#b89cff"/>
+      <stop offset="1" stop-color="#5742a6"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="56" cy="86" rx="42" ry="13" fill="#080d13" opacity=".42"/>
+  <path fill="#101720" d="M15 27h66l19 29-19 29H15z"/>
+  <path fill="url(#heavy)" stroke="#d8e2ef" stroke-width="3" d="M22 19h55l20 31-20 42H22z"/>
+  <rect x="25" y="17" width="13" height="77" rx="6" fill="#161d29"/>
+  <rect x="72" y="17" width="13" height="77" rx="6" fill="#161d29"/>
+  <path fill="url(#plating)" stroke="#eee8ff" stroke-width="3" d="M37 34h35l12 18-12 22H37L26 52z"/>
+  <path fill="#eee8ff" d="M71 47h35v12H71z"/>
+  <path fill="#2f294d" d="M43 40h20l8 12-8 12H43l-8-12z"/>
+  <circle cx="51" cy="52" r="7" fill="#eee8ff"/>
+  <path fill="#e6dcff" opacity=".52" d="M24 30 38 23l-6 18zm0 49 14 7-6-18z"/>
+</svg>

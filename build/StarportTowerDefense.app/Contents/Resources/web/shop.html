@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>星港商城</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="shop-page">
+    <main class="shop-shell">
+      <header class="shop-hero">
+        <div>
+          <p class="eyebrow">长期进度</p>
+          <h1>星港商城</h1>
+        </div>
+        <a class="action-link" href="index.html">返回战斗</a>
+      </header>
+
+      <section class="shop-summary" aria-live="polite">
+        <div>
+          <span>星币</span>
+          <strong id="shopStarsText">0</strong>
+        </div>
+        <div>
+          <span>最高波次</span>
+          <strong id="shopBestWaveText">0</strong>
+        </div>
+        <div>
+          <span>已解锁</span>
+          <strong id="shopUnlockedText">1/4</strong>
+        </div>
+      </section>
+
+      <section class="shop-panel shop-page-panel" aria-label="防御塔商城">
+        <div class="shop-panel-head">
+          <div>
+            <span>防御塔</span>
+            <strong>永久解锁</strong>
+          </div>
+        </div>
+        <div class="shop-card-grid">
+          <button class="shop-card unlocked" type="button" data-shop-tower="basic">
+            <img src="assets/tower-pulse.svg" alt="" />
+            <span>
+              <strong>脉冲塔</strong>
+              <small>基础单体输出，默认拥有。</small>
+            </span>
+            <b>已解锁</b>
+          </button>
+
+          <button class="shop-card" type="button" data-shop-tower="slow">
+            <img src="assets/tower-frost.svg" alt="" />
+            <span>
+              <strong>冰霜塔</strong>
+              <small>低伤害，但能减速敌人。</small>
+            </span>
+            <b>80 星币</b>
+          </button>
+
+          <button class="shop-card" type="button" data-shop-tower="splash">
+            <img src="assets/tower-rift.svg" alt="" />
+            <span>
+              <strong>裂波塔</strong>
+              <small>对小范围内全部坦克造成伤害。</small>
+            </span>
+            <b>140 星币</b>
+          </button>
+
+          <button class="shop-card" type="button" data-shop-tower="chain">
+            <img src="assets/tower-chain.svg" alt="" />
+            <span>
+              <strong>电磁塔</strong>
+              <small>闪电会在附近坦克之间跳跃。</small>
+            </span>
+            <b>220 星币</b>
+          </button>
+        </div>
+      </section>
+
+      <p id="shopMessageText" class="message shop-message">击毁坦克和守住波次可以获得星币。</p>
+    </main>
+
+    <script src="shop.js"></script>
+  </body>
+</html>

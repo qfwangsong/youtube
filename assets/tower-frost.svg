@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="ice" x1="26" y1="10" x2="72" y2="76">
+      <stop stop-color="#ecfbff"/>
+      <stop offset=".48" stop-color="#74d8ff"/>
+      <stop offset="1" stop-color="#2670d9"/>
+    </linearGradient>
+    <linearGradient id="base" x1="18" y1="25" x2="76" y2="83">
+      <stop stop-color="#5e6e82"/>
+      <stop offset="1" stop-color="#182233"/>
+    </linearGradient>
+    <filter id="frostGlow" x="-45%" y="-45%" width="190%" height="190%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path fill="#080d13" opacity=".38" d="M19 71 48 54l29 17-29 17z"/>
+  <path fill="url(#base)" stroke="#92a6bf" stroke-width="2" d="M18 61 48 44l30 17-30 17z"/>
+  <path fill="#182233" stroke="#37516f" stroke-width="4" d="M30 58 48 48l18 10-18 10z"/>
+  <path fill="url(#ice)" stroke="#d9f8ff" stroke-width="3" filter="url(#frostGlow)" d="M48 9 65 42 54 68H42L31 42z"/>
+  <path fill="#ffffff" opacity=".48" d="M48 15 55 43 49 63 43 44z"/>
+  <path fill="#b9efff" opacity=".9" d="m27 28-12 2 9 8zm42 0 12 2-9 8zM48 5l-5-5h10z"/>
+  <circle cx="48" cy="45" r="8" fill="#effcff"/>
+</svg>
